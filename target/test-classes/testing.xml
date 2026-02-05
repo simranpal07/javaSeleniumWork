@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amazon Automation Suite">
+    <test name="Add To Cart Test">
+        <classes>
+            <class name="com.prime.selenium.tests.AmazonAddToCartTest"/>
+        </classes>
+    </test>
+</suite>

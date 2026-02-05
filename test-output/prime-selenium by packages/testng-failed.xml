@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [prime-selenium by packages]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="com.prime.selenium.tests(failed)">
+    <classes>
+      <class name="com.prime.selenium.tests.AmazonAddToCartTest">
+        <methods>
+          <include name="addMonitorAndVerifyCheckoutRedirectsToLogin"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.prime.selenium.tests.AmazonAddToCartTest -->
+    </classes>
+  </test> <!-- com.prime.selenium.tests(failed) -->
+</suite> <!-- Failed suite [prime-selenium by packages] -->
